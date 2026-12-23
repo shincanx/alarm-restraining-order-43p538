@@ -1,0 +1,1 @@
+Build entry 1 for The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You: one funny line at most 160 characters in the guilty alarm clock's voice, stdlib only, writes entry.txt to MAKEFUN_OUTPUT_DIR.
